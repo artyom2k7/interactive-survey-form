@@ -1,0 +1,114 @@
+body{
+    background-image: url(../img/bgc.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+input, select, textarea{
+    width: 300px;
+    padding: 15px;
+    margin-top: 10px;
+    border: 2px solid #1abc9c;
+    background-color: #fff;
+    color: #000;
+    outline: none;
+    border-radius: 8px;    
+}
+input::placeholder{
+    color: #16a085;
+    font-family: Verdana;
+    font-size: 16px;
+    visibility: visible;
+    transition: all 1s;
+}
+form{
+    width: 700px;
+    margin: 50px auto;
+    text-align: center;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 8px;
+}
+h1{
+    margin: 0;
+    margin-bottom: 20px;
+}
+legend{
+    text-align: left;
+}
+fieldset{
+    border-color: #1abc9c; 
+}
+label{
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+    color: #16a085;
+}
+.radio{
+    display:inline-block;
+    color: #000;
+}
+input[type=radio], input[type="checkbox"]{
+    width: 13px;
+}
+.box{
+    display: inline-block;
+    margin: bottom;
+}
+input[type="submit"]{
+    color: #fff;
+    background-color: #16a085;
+}
+input[type="submit"]:hover{
+    color:#16a085;
+    background-color: #fff;
+    cursor: pointer;
+    width: 320px;
+}
+#left_ad{
+    margin: 0;
+    padding: 60px 0;
+    border: none;
+    position: fixed;
+    top: 5%;
+    width: 200px;
+    height: 76%;
+    text-align: center;
+    font-size: 35px;
+    background-color: aquamarine;
+    opacity: 0.4;
+}
+.contact-block{
+    display: inline-block;
+    position: relative;
+    margin-bottom: 8px;
+}
+.contact-block label {
+    position: absolute;
+    top: 8px;
+    left: 17px;
+    color: #16a085;
+    font-family: Verdana;
+    font-size: 16px;
+    background-color: #fff;
+    visibility: hidden;
+    transition: all 0.4s;
+}
+input:focus + label{
+    visibility: visible;
+    top: -15px;
+    transition: all 0.4s;
+}
+input:focus::placeholder{
+    visibility: hidden;
+    color: #fff;
+    transition: color 0.7s;
+}
+input:not(:placeholder-shown) + label{
+    top: -15px;
+    visibility: visible;
+}
+  
+
+
+
